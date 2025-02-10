@@ -4,5 +4,5 @@ Esto es una prueba de edición
 
 Texto en **negrita**
 
-Imagen:
+Imagen:  
 ![](https://github.com/Obijuan/LTAW-Practicas/blob/main/P0/Ejercicio2-img1.gif)  
